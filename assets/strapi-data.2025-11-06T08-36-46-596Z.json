@@ -1,0 +1,35 @@
+{
+  "home-banners": {
+    "code": 2,
+    "is_active": true,
+    "country": "KE",
+    "banners": [
+      {
+        "id": 3,
+        "mobile_banner": "http://localhost:1337/uploads/home_la_liga_banner_mobile_7ffa45a1ad.avif",
+        "desktop_banner": "http://localhost:1337/uploads/home_la_liga_banner_desktop_0c6b8daf03.avif",
+        "link": "/pepeta-hunt"
+      },
+      {
+        "id": 1,
+        "mobile_banner": "http://localhost:1337/uploads/home_la_liga_banner_mobile_7ffa45a1ad.avif",
+        "desktop_banner": "http://localhost:1337/uploads/home_la_liga_banner_desktop_0c6b8daf03.avif",
+        "link": "/sports"
+      }
+    ]
+  },
+  "terms-and-conditions": {
+    "id": "1",
+    "title": "General Terms And Conditions",
+    "url": "terms-conditions",
+    "subCategories": [
+      {
+        "id": "1.1",
+        "title": "Important Information",
+        "has_content": true,
+        "content": "<p></p><table><tbody><tr><td><p><em>Please ensure that You read and understand these terms prior to using the Service. Acceptance of these terms and conditions is a personal undertaking to be bound by these Terms. If you do not accept these Terms, please do not use Pepeta’s Services. The terms contain important information about the legal agreement between You and Us and provide information about what other documents form part of our relationship with You.</em></p><p>In these Terms and Conditions (“hereinafter “<strong>The Terms</strong>”):</p><ul><li>Reference to “Pepeta” “We” “our” or “Us” is reference to Norm Kickoff Kenya Limited, Pepeta and or its successors in title and assigns;</li><li>Norm Kickoff Kenya Limited t/a Pepeta, is licensed and regulated by the Betting Control and Licensing Board of Kenya (“BCLB”) under the Betting, Lotteries and Gaming Act, Cap 131, Laws of Kenya;</li><li>Pepeta is a licensed trademark owned and operated by Norm Kickoff Kenya Limited and/or its affiliates and group companies. Norm Kickoff Kenya is a company registered under the Companies Act of Kenya, 2015 and having its registered address at Karuna Close, Westlands, Nairobi</li><li>Reference to “You” “Your’ the “Player” or “Customer(s)” is reference to any person using the Service.</li><li>Reference to \\\"Applicable Laws\\\" means all duly promulgated applicable state and local laws, regulations, rules, ordinances, codes, decrees, judgments, directives, judicial or administrative orders, permits and other duly authorized actions of any government authority having the force of law in the Republic of Kenya as they may be issued and enforced from time to time.</li><li>Reference to \\\"Data Protection Laws\\\" means any law, statute, subordinate legislation, regulation, order, mandatory guidance or code of practice, judgment of a relevant court of law, or directives or requirements of any regulatory body which relates to the protection of individuals with regard to the processing of personal data to which You are subject including the Data Protection Act, 2019 and any statutory modification or re-enactment thereof.</li></ul><p>It is important that you read these Terms together with any other policy (including our&nbsp;<a href=\"\\&quot;https://pepeta.com/legal-terms/privacy-policy\\&quot;\">Data Privacy Policy</a>&nbsp;or any privacy policy we may provide on specific occasions when we are collecting or processing personal data about You so that You are fully aware of how and why we are using your Personal Data. These Terms supplement other policies and terms and is not intended to override them. We also recommend that you print a copy of these Terms for future reference.</p></td></tr></tbody></table>",
+        "miniCategories": []
+      }
+    ]
+  }
+}
